@@ -1,7 +1,7 @@
 # Codeweek
 
 A Rust project created for EU Code Week 2026. The project activity was open
-from **10 November 2026 through 17 November 2026**.
+from **10 November 2026 through 17 December 2026**.
 
 Copyright (C) 2026 n206 <notnandor@posteo.nl>
 
