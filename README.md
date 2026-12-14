@@ -2,6 +2,7 @@
 
 A Rust project created for EU Code Week 2026. The project activity was open
 from **10 November 2026 through 17 December 2026**.
+The latest iteration can be found at [`gitlab.com`](https://gitlab.com/n_206/blathy-codeweek), but it should automatically be merged to this repo.
 
 Copyright (C) 2026 n206 <notnandor@posteo.nl>
 
